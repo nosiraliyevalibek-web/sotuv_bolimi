@@ -36,18 +36,14 @@ database = {
 }
 database_r_qosh = {}
 database_r_sot = {} 
-
 for key, value in database.items():
     database_r_qosh[key] = value.copy()
     for key_2, value_2 in database_r_qosh[key].items():
         database_r_qosh[key][key_2] = 0
-
 for key, value in database.items():
     database_r_sot[key] = value.copy()
     for key_2, value_2 in database_r_sot[key].items():
         database_r_sot[key][key_2] = 0
-
-
 #############################################     MAHSULOTNI KO'RISH BO'LIMI    ##################################################
 print("Sotuv bo'limizda bor mahsulotlar ro'yhati".center(135))
 for key, value in database.items():
@@ -57,13 +53,10 @@ for key, value in database.items():
     for key_2, value_2 in value.items():
         print(key_2, end="  ")
     print()
-
 print("Hurmatli foydalanuvchi bizning online marketimizga xush kelibsiz!".center(135))
-
 while True:
     print("1.Mahsulot qo'shish\n2.Mahsulot sotish\n3.Hisobot bo'limi\n0.Dasturni tugatish")
     menu=input("Tanlang: ")
-
 #############################################     MAHSULOTNI QO'SHISH BO'LIMI    ##################################################
     if menu == '1':
         while True:
@@ -112,7 +105,6 @@ while True:
                                     print("   Siz mahsulot miqdorini xato kiritdingiz! Iltimos qayta urinib ko'ring!   ".center(135))
                                     continue
                 print("   Mahsulot qo'shildi!   ".center(135, '■'))
-
 #############################################     MAHSULOTNI SOTISH BO'LIMI      ##################################################
     elif menu == '2':
         while True:
@@ -144,10 +136,8 @@ while True:
                                 continue
                     else:
                         print("Bunday mahsulot yo'q!".center(135))
-
 #############################################     HISOBOTNI KO'RISH BO'LIMI      ##################################################
     elif menu == '3':
-        
         while True:
             print("Admin bo'limiga kirishni davom etasizmi?".center(135))
             ha_yoki_yoq=input("Ha✅/Yo'q❎: ")
@@ -178,7 +168,6 @@ while True:
             else:
                 print("   Admin bo'limidan chiqildi!   ".center(135))
                 break
-
 #############################################     DASTURNI TUGATISH BO'LIMI      ##################################################
     elif menu == '0':
         print("Hurmatli foydalanuvchi bizning online marketimizga foydalanganiz uchun mamnunmiz😁".center(135))
@@ -186,5 +175,4 @@ while True:
     else:
         print("   Noto'g'ri amal!   ".center(135, '■'))
         continue
-
 ############################################            DASTUR TUGADI            ##################################################
