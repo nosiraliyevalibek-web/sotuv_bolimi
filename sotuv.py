@@ -176,3 +176,5 @@ while True:
         print("   Noto'g'ri amal!   ".center(135, '■'))
         continue
 ############################################            DASTUR TUGADI            ##################################################
+
+print ("jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj")
